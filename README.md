@@ -49,6 +49,15 @@ const beatriz = {
 
 ---
 
+## 🤖 IA no meu caminho
+
+Gosto muito de Inteligência Artificial e levo isso para os meus projetos: o **ATSAdapta** e o assistente **Jarvis**, do Portfólio Retrô, usam a Gemini API.
+
+- 📚 Estudando na Trilha de IA com React (Santander Open Academy 2026)
+- 🏅 Em busca de certificações em IA
+
+---
+
 ## 💻 Stack Tecnológica
 
 <div align="center">
@@ -94,22 +103,6 @@ const beatriz = {
 
 **Stack:** React + Tailwind + OpenStreetMap API  
 **Destaques:** Busca de hemocentros • Cálculo de distância
-
----
-
-### 🧭 [Passo IA](https://github.com/BeatrizS97/Projeto-Passo-IA)
-**IA | Educação**
-
-**Stack:** React + APIs de IA  
-**Destaques:** Interface conversacional • Planos de estudo personalizados
-
----
-
-### 😊 [Humorômetro](https://github.com/BeatrizS97/Projetos_Simples_e_Praticos_Front-End)
-**Frontend | Visualização de Dados**
-
-**Stack:** JavaScript + Chart.js + CSS3  
-**Destaques:** Análise visual de humor • Animações com confete • Persistência local
 
 <div align="center">
 
