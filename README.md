@@ -114,7 +114,7 @@ Gosto muito de Inteligência Artificial e levo isso para os meus projetos: o **A
 
 ## 📈 Atividade de Contribuições
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BeatrizS97&custom_title=Gráfico%20de%20Contribuições&hide_border=true&bg_color=0D1117&color=C026D3&line=8B5CF6&point=EC4899&area=true&area_color=8B5CF6&title_color=C026D3&radius=10" alt="Gráfico de Contribuições"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BeatrizS97&theme=radical" alt="Gráfico de Contribuições"/>
 
 ---
 
