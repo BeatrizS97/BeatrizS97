@@ -65,7 +65,7 @@ const beatriz = {
 <br><br>
 
 <img src="https://img.shields.io/badge/Integração_IA-8B5CF6?style=for-the-badge&logo=googlegemini&logoColor=white" alt="IA"/>
-<img src="https://img.shields.io/badge/Design%20System-C026D3?style=for-the-badge" alt="Design System"/>
+<img src="https://img.shields.io/badge/UI_UX_Design-C026D3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="UI UX Design"/>
 <img src="https://img.shields.io/badge/Chart.js-EC4899?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
 
 </div>
