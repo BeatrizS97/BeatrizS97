@@ -26,7 +26,7 @@
 
 ---
 
-## 🌸 Sobre Mim
+## Sobre Mim
 
 ```typescript
 const beatriz = {
@@ -49,16 +49,16 @@ const beatriz = {
 
 ---
 
-## 🔮 IA no meu caminho
+## IA no meu caminho
 
 Gosto muito de Inteligência Artificial e levo isso para os meus projetos: o **ATSAdapta** e o assistente **Jarvis**, do Portfólio Retrô, usam a Gemini API.
 
-- 🪄 Estudando na Trilha de IA com React (Santander Open Academy 2026)
-- ✨ Em busca de certificações em IA
+- Estudando na Trilha de IA com React (Santander Open Academy 2026)
+- Em busca de certificações em IA
 
 ---
 
-## 🦋 Stack Tecnológica
+## Stack Tecnológica
 
 <div align="center">
 
@@ -80,9 +80,9 @@ Gosto muito de Inteligência Artificial e levo isso para os meus projetos: o **A
 
 ---
 
-## 💫 Projetos em Destaque
+## Projetos em Destaque
 
-### 💾 [Portfólio Retrô](https://beatriz-portfolio-retro.vercel.app/)
+### [Portfólio Retrô](https://beatriz-portfolio-retro.vercel.app/)
 **Nostalgia dos anos 2000 | Aplicação Full-Stack**
 
 **Stack:** React + TypeScript + Supabase + Gemini API  
@@ -90,7 +90,7 @@ Gosto muito de Inteligência Artificial e levo isso para os meus projetos: o **A
 
 ---
 
-### 🎀 [ATSAdapta](https://github.com/BeatrizS97/ATSAdapta)
+### [ATSAdapta](https://github.com/BeatrizS97/ATSAdapta)
 **IA | Carreira**
 
 **Stack:** React + Node.js + Gemini API  
@@ -98,7 +98,7 @@ Gosto muito de Inteligência Artificial e levo isso para os meus projetos: o **A
 
 ---
 
-### 💗 [Doe Vida](https://github.com/BeatrizS97/Projeto-Doe-Vida)
+### [Doe Vida](https://github.com/BeatrizS97/Projeto-Doe-Vida)
 **Impacto Social | Mobile-first**
 
 **Stack:** React + Tailwind + OpenStreetMap API  
@@ -106,19 +106,19 @@ Gosto muito de Inteligência Artificial e levo isso para os meus projetos: o **A
 
 <div align="center">
 
-### [🗂️ Ver Todos os Projetos →](https://github.com/BeatrizS97?tab=repositories)
+## [🗂️ Ver Todos os Projetos →](https://github.com/BeatrizS97?tab=repositories)
 
 </div>
 
 ---
 
-## 🌙 Atividade de Contribuições
+## Atividade de Contribuições
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BeatrizS97&theme=radical" alt="Gráfico de Contribuições"/>
 
 ---
 
-## 💎 Meus Diferenciais
+## Meus Diferenciais
 
 <div align="center">
 
@@ -133,7 +133,7 @@ Gosto muito de Inteligência Artificial e levo isso para os meus projetos: o **A
 
 ---
 
-## 💜 Aberta a Oportunidades | Open to Opportunities
+## Aberta a Oportunidades | Open to Opportunities
 
 ```yaml
 buscando: Desenvolvedora Front-End ou Full-Stack Júnior
