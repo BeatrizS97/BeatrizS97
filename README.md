@@ -10,12 +10,12 @@
 
 <a href="https://www.linkedin.com/in/beatrizsilvasantos-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://beatriz-portfolio-retro.vercel.app/"><img src="https://img.shields.io/badge/Portfólio_Retrô-C026D3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfólio"/></a>
-<a href="mailto:beatriz.santos.ads97@gmail.com"><img src="https://img.shields.io/badge/E--mail-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<a href="mailto:beatriz.santos.ads97@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge" alt="E-mail"/></a>
 
 <br><br>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BeatrizS97&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=C026D3&icon_color=8B5CF6&text_color=FFF&border_radius=10" alt="Estatísticas do GitHub"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BeatrizS97&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=C026D3&text_color=FFF&border_radius=10" alt="Linguagens mais usadas"/>
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BeatrizS97&theme=radical" alt="Estatísticas do GitHub"/>
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BeatrizS97&theme=radical" alt="Linguagens mais usadas"/>
 
 <br>
 
@@ -65,7 +65,7 @@ const beatriz = {
 <br><br>
 
 <img src="https://img.shields.io/badge/Integração_IA-8B5CF6?style=for-the-badge&logo=googlegemini&logoColor=white" alt="IA"/>
-<img src="https://img.shields.io/badge/Design_System-C026D3?style=for-the-badge&logo=figma&logoColor=white" alt="Design System"/>
+<img src="https://img.shields.io/badge/Design%20System-C026D3?style=for-the-badge" alt="Design System"/>
 <img src="https://img.shields.io/badge/Chart.js-EC4899?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
 
 </div>
