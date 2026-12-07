@@ -1,31 +1,27 @@
 <div align="center">
-<!-- Header Animado Premium com Gradiente Rosa/Roxo -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,30:C026D3,70:EC4899,100:8B5CF6&height=200&section=header&text=Beatriz%20Silva%20Santos&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedora%20Full-Stack%20|%20Contadora%20de%20Histórias%20com%20Dados%20|%20Especialista%20em%20UI&descAlignY=55&descSize=18"/>
-<br>
-<!-- Typing Effect Profissional -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,30:C026D3,70:EC4899,100:8B5CF6&height=200&section=header&text=Beatriz%20Silva%20Santos&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedora%20Full-Stack%20J%C3%BAnior%20|%20Contadora%20de%20Hist%C3%B3rias%20|%20Apaixonada%20por%20UI&descAlignY=55&descSize=18" alt="Beatriz Silva Santos"/>
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=C026D3&center=true&vCenter=true&width=600&lines=Transformando+dados+em+experiências+visuais;Front-end+com+propósito+e+design+intencional;IA+aplicada+a+impacto+social+real;Ex-pedagoga+→+Full-Stack+Developer;Construindo+interfaces+que+contam+histórias" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=C026D3&center=true&vCenter=true&width=600&lines=Front-end+com+prop%C3%B3sito+e+design+intencional;React+%2B+Next.js+%2B+TypeScript;IA+aplicada+a+problemas+reais;Das+Letras+ao+c%C3%B3digo;Construindo+interfaces+que+contam+hist%C3%B3rias" alt="Typing SVG"/>
 </a>
+
 <br><br>
-<!-- Social Badges com Rosa/Roxo -->
-<a href="https://www.linkedin.com/in/beatrizsilvasantos-dev/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/BeatrizS97">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://beatrizs97.github.io/Portfolio">
-  <img src="https://img.shields.io/badge/Portfólio-C026D3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfólio"/>
-</a>
+
+<a href="https://www.linkedin.com/in/beatrizsilvasantos-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://beatriz-portfolio-retro.vercel.app/"><img src="https://img.shields.io/badge/Portfólio_Retrô-C026D3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfólio"/></a>
+<a href="mailto:beatriz.santos.ads97@gmail.com"><img src="https://img.shields.io/badge/E--mail-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+
 <br><br>
-<!-- GitHub Stats com Tema Customizado Rosa/Roxo -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BeatrizS97&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=C026D3&icon_color=8B5CF6&text_color=FFF&border_radius=10&count_private=false&include_all_commits=false" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BeatrizS97&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=C026D3&text_color=FFF&border_radius=10&count_private=false&include_all_commits=false" />
-<!-- Contadores Profissionais -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=BeatrizS97&color=C026D3&style=flat-square&label=Visualizações+do+Perfil" alt="Visualizações"/>
-  <img src="https://img.shields.io/github/followers/BeatrizS97?style=flat-square&color=8B5CF6&labelColor=181717&logo=github&label=Seguidores" alt="Seguidores"/>
-</div>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=BeatrizS97&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=C026D3&icon_color=8B5CF6&text_color=FFF&border_radius=10" alt="Estatísticas do GitHub"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BeatrizS97&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=C026D3&text_color=FFF&border_radius=10" alt="Linguagens mais usadas"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=BeatrizS97&color=C026D3&style=flat-square&label=Visualizações+do+Perfil" alt="Visualizações"/>
+<img src="https://img.shields.io/github/followers/BeatrizS97?style=flat-square&color=8B5CF6&labelColor=181717&logo=github&label=Seguidores" alt="Seguidores"/>
+
 </div>
 
 ---
@@ -33,47 +29,21 @@
 ## 🎯 Sobre Mim
 
 ```typescript
-interface Desenvolvedora {
-  nome: string;
-  cargo: string;
-  formacao_anterior: string;
-  formacao_atual: string;
-  
-  stack_tecnica: {
-    frontend: string[];
-    backend: string[];
-    dados: string[];
-    ferramentas: string[];
-  };
-  
-  diferenciais: string[];
-  aprendendo_atualmente: string[];
-}
-
-const beatriz: Desenvolvedora = {
+const beatriz = {
   nome: "Beatriz Silva Santos",
   cargo: "Desenvolvedora Full-Stack Júnior",
-  formacao_anterior: "Transição de Carreira: Pedagogia → Tecnologia",
-  formacao_atual: "Análise e Desenvolvimento de Sistemas @ FATEC",
-  
-  stack_tecnica: {
-    frontend: [
-      "React", "Vue.js", "React Native", "JavaScript ES6+",
-      "CSS3 Avançado", "Animações", "Design Responsivo"
-    ],
-    backend: ["PHP", "Node.js", "REST APIs", "MySQL"],
-    dados: ["Chart.js", "Visualização de Dados", "Analytics"],
-    ferramentas: ["Git", "Figma", "VS Code", "Firebase"]
-  },
-  
-  diferenciais: [
-    "95% dos projetos incluem animações reais em CSS/JS",
-    "83% usam persistência de dados (localStorage/banco)",
-    "70% apresentam gráficos e storytelling visual",
-    "Perspectiva única de UX vinda da formação em educação"
+  agora: "Front-end @ Café Bugado",
+  formacao: [
+    "Análise e Desenvolvimento de Sistemas @ FATEC (2026)",
+    "Licenciatura em Letras: Português e Inglês",
   ],
-  
-  aprendendo_atualmente: ["TypeScript", "Next.js", "Python para Ciência de Dados"]
+  stack: {
+    frontend: ["React", "Next.js", "TypeScript", "Tailwind", "MUI", "SASS"],
+    backend: ["Node.js", "C# / .NET", "PHP", "SQL"],
+    qualidade: ["Vitest", "Jest", "Testing Library", "Playwright", "Storybook"],
+  },
+  aprendendo: ["Trilha Front-End (Ada & Artemisia)", "IA com React (Santander)"],
+  idiomas: ["Português (nativo)", "Inglês (B1)", "Espanhol (básico)"],
 };
 ```
 
@@ -84,43 +54,19 @@ const beatriz: Desenvolvedora = {
 <div align="center">
 
 ### Desenvolvimento Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vue,js,html,css,tailwind,sass&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,sass,materialui&theme=dark" alt="Frontend"/>
 
 ### Backend & Banco de Dados
-<p>
-  <img src="https://skillicons.dev/icons?i=php,nodejs,mysql,firebase,git,github&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,cs,dotnet,php,supabase,postgres,mysql&theme=dark" alt="Backend"/>
 
-### Ferramentas & Design
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,figma,npm,postman&theme=dark" />
-</p>
+### Ferramentas, Testes & Design
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,vitest,jest,figma,vscode&theme=dark" alt="Ferramentas"/>
 
-<br>
+<br><br>
 
-<!-- Badges Customizados Rosa/Roxo -->
-<img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Integração_IA-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Visualização_de_Dados-C026D3?style=for-the-badge&logo=chartdotjs&logoColor=white"/>
-
-</div>
-
----
-
-## 📊 Distribuição de Expertise
-
-<div align="center">
-
-| Área de Atuação | Proficiência | Destaque Principal |
-|:----------------|:------------:|:-------------------|
-| **Desenvolvimento Frontend** | ████████████████████░ 95% | Design de interface, animações, responsividade |
-| **Análise e Visualização de Dados** | ███████████████████░░ 90% | Storytelling com dados, métricas significativas |
-| **Integração Full-Stack** | ██████████████████░░░ 85% | Integração de APIs, arquitetura, persistência |
-| **Design UI/UX** | ██████████████████░░░ 85% | Design centrado no usuário, acessibilidade |
-| **IA & Automação** | ███████████████░░░░░░ 70% | Prototipagem ética, aplicações sociais |
+<img src="https://img.shields.io/badge/Integração_IA-8B5CF6?style=for-the-badge&logo=googlegemini&logoColor=white" alt="IA"/>
+<img src="https://img.shields.io/badge/Design_System-C026D3?style=for-the-badge&logo=figma&logoColor=white" alt="Design System"/>
+<img src="https://img.shields.io/badge/Chart.js-EC4899?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
 
 </div>
 
@@ -128,21 +74,35 @@ const beatriz: Desenvolvedora = {
 
 ## 🚀 Projetos em Destaque
 
-<div align="justify">
+### 🖥️ [Portfólio Retrô](https://beatriz-portfolio-retro.vercel.app/)
+**Nostalgia dos anos 2000 | Aplicação Full-Stack**
 
-### 🩸 [Doe Vida](https://github.com/BeatrizS97/Projeto-Doe-Vida)
-**Impacto Social | Aplicação Full-Stack**
-
-**Stack:** React + PHP + MySQL  
-**Destaques:** Acompanhamento de doações em tempo real • Métrica "1 doação = 4 vidas" • Sistema de gamificação • Dashboard responsivo
+**Stack:** React + TypeScript + Supabase + Gemini API  
+**Destaques:** Windows XP, Orkut e MSN • Assistente Jarvis • 3 idiomas • 71 testes
 
 ---
 
-### [Passo IA](https://github.com/BeatrizS97/Projeto-Passo-IA)
-**Integração com IA | Educação**
+### 📄 [ATSAdapta](https://github.com/BeatrizS97/ATSAdapta)
+**IA | Carreira**
+
+**Stack:** React + Node.js + Gemini API  
+**Destaques:** Método STAR • Compatibilidade com a vaga • Exportação em TXT, PDF e Word
+
+---
+
+### 🩸 [Doe Vida](https://github.com/BeatrizS97/Projeto-Doe-Vida)
+**Impacto Social | Mobile-first**
+
+**Stack:** React + Tailwind + OpenStreetMap API  
+**Destaques:** Busca de hemocentros • Cálculo de distância
+
+---
+
+### 🧭 [Passo IA](https://github.com/BeatrizS97/Projeto-Passo-IA)
+**IA | Educação**
 
 **Stack:** React + APIs de IA  
-**Destaques:** Interface conversacional • Planos de estudo personalizados • Respostas sensíveis ao contexto • Foco em impacto social
+**Destaques:** Interface conversacional • Planos de estudo personalizados
 
 ---
 
@@ -150,17 +110,9 @@ const beatriz: Desenvolvedora = {
 **Frontend | Visualização de Dados**
 
 **Stack:** JavaScript + Chart.js + CSS3  
-**Destaques:** Acompanhamento de humor em tempo real • Análise visual de tendências • Animações com confete • Persistência local de dados
+**Destaques:** Análise visual de humor • Animações com confete • Persistência local
 
----
-
-### 🎨 [Portfólio Interativo](https://beatrizs97.github.io/Portfolio)
-**Showcase | UI Avançada**
-
-**Stack:** Vue.js + CSS Avançado  
-**Destaques:** Efeitos glassmorphism • Animações suaves • Narrativa de projetos • Design responsivo
-
-<br>
+<div align="center">
 
 ### [📂 Ver Todos os Projetos →](https://github.com/BeatrizS97?tab=repositories)
 
@@ -170,11 +122,7 @@ const beatriz: Desenvolvedora = {
 
 ## 📈 Atividade de Contribuições
 
-<div align="center">
-
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BeatrizS97&custom_title=Gráfico%20de%20Contribuições&hide_border=true&bg_color=0D1117&color=C026D3&line=8B5CF6&point=EC4899&area=true&area_color=8B5CF6&title_color=C026D3&radius=10" alt="Gráfico de Contribuições"/>
-
-</div>
 
 ---
 
@@ -184,11 +132,10 @@ const beatriz: Desenvolvedora = {
 
 | Característica | Aplicação Prática |
 |:---------------|:------------------|
-| **Design com Propósito** | Cada animação tem função — não é só estética, mas significado |
-| **Dados Humanizados** | Transformo números frios em histórias que geram empatia e ação |
-| **Formação em Educação** | Comunicação clara e UX pensada para usuários reais |
-| **Curva de Aprendizado Rápida** | De zero a produção em projetos complexos em poucas semanas |
-| **Resiliência Profissional** | Transição de carreira bem-sucedida demonstra adaptabilidade |
+| **Design com Propósito** | Cada animação tem função, não é só estética |
+| **Formação em Letras** | Comunicação clara e textos pensados para quem usa |
+| **Qualidade desde o início** | Testes automatizados, PRs revisados e CI/CD |
+| **Liderança** | 3 anos como vice-presidente voluntária em associação cultural |
 
 </div>
 
@@ -196,79 +143,25 @@ const beatriz: Desenvolvedora = {
 
 ## 🎯 Aberta a Oportunidades | Open to Opportunities
 
-<div align="center">
-  
 ```yaml
-
-# Em Português
-buscando:
-  - cargo: Desenvolvedor(a) Júnior Frontend / Full-Stack / Analista de Dados
-  - tipo: Estágio ou Cargo Júnior
-  - foco: Frontend, Full-Stack, Visualização de Dados
-  
-interesses:
-  - Projetos tecnológicos com impacto social (saúde, educação, acessibilidade)
-  - Colaborações criativas em UI/UX
-  - Discussões éticas sobre IA
-  - Mentoria reversa (ensinar UX, aprender escalabilidade)
-
-disponibilidade: Imediata
-modelo_trabalho: [Remoto, Híbrido, Presencial]
-localizacao: Aberta a realocação
+buscando: Desenvolvedora Front-End ou Full-Stack Júnior
+modelo: 100% remoto
+interesses: [impacto social, UI/UX, acessibilidade, ética em IA]
 
 # In English
-seeking:
-  - position: Junior Frontend / Full-Stack Developer / Data Analyst
-  - type: Internship or Junior Role
-  - focus: Frontend, Full-Stack, Data Visualization
-  
-interests:
-  - Tech projects with social impact (health, education, accessibility)
-  - Creative UI/UX collaborations
-  - Ethical AI discussions
-  - Reverse mentoring (teach UX, learn scalability)
-
-availability: Immediate
-work_model: [Remote, Hybrid, On-site]
-location: Open to relocation
+seeking: Junior Front-End or Full-Stack Developer
+work_model: fully remote
+interests: [social impact, UI/UX, accessibility, AI ethics]
 ```
 
-</div>
-
----
-
-## 💌 Vamos nos conectar
-
-<div align="center">
-
-**Cada link abre uma camada diferente da minha jornada:**
-
-<a href="https://www.linkedin.com/in/beatrizsilvasantos-dev/">
-  <img src="https://img.shields.io/badge/Jornada_Profissional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" height="35"/>
-</a>
-<a href="https://github.com/BeatrizS97">
-  <img src="https://img.shields.io/badge/Portfólio_de_Código-181717?style=for-the-badge&logo=github&logoColor=white" height="35"/>
-</a>
-<a href="https://beatrizs97.github.io/Portfolio">
-  <img src="https://img.shields.io/badge/Showcase_Interativo-C026D3?style=for-the-badge&logo=google-chrome&logoColor=white" height="35"/>
-</a>
-<br><br>
-
-**📧 Email:** beatriz.santos.ads97@gmail.com  
-**🌐 Disponível para trabalho remoto global**
-
-</div>
-
 ---
 
 <div align="center">
 
-### 💭 "Frontend não é só código — é experiência, emoção e narrativa"
+### 💭 "Frontend não é só código: é experiência, emoção e narrativa"
 
-<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,30:C026D3,70:EC4899,100:8B5CF6&height=120&section=footer" alt=""/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,30:C026D3,70:EC4899,100:8B5CF6&height=120&section=footer"/>
-
-<sub>✨ Construído com paixão, café e código limpo | Atualizado em: Janeiro 2026</sub>
+<sub>✨ Construído com paixão, café e código limpo | Atualizado em: Dezembro 2026</sub>
 
 </div>
